@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Task Manager</string>
+    
+    <string-array name="priority_array">
+        <item>HIGH</item>
+        <item>MEDIUM</item>
+        <item>LOW</item>
+    </string-array>
+</resources>

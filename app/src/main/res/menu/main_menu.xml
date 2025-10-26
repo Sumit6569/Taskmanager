@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/delete_all_tasks"
+        android:title="Delete All Tasks"
+        app:showAsAction="never" />
+
+    <item
+        android:title="Filter">
+        <menu>
+            <item
+                android:id="@+id/filter_all"
+                android:title="All Tasks" />
+            <item
+                android:id="@+id/filter_active"
+                android:title="Active Tasks" />
+            <item
+                android:id="@+id/filter_completed"
+                android:title="Completed Tasks" />
+            <item
+                android:id="@+id/filter_high"
+                android:title="High Priority" />
+            <item
+                android:id="@+id/filter_medium"
+                android:title="Medium Priority" />
+            <item
+                android:id="@+id/filter_low"
+                android:title="Low Priority" />
+        </menu>
+    </item>
+
+</menu>
